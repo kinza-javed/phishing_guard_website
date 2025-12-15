@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Phishing Guard
 
 A modern, fully responsive dark-themed Phishing Guard web application built with React, Tailwind CSS, and Framer Motion.
@@ -71,3 +72,6 @@ The color scheme can be customized in `tailwind.config.js`. The main theme color
 ## License
 
 MIT
+=======
+# web_development_project-
+>>>>>>> 60a92aea517003a868d839a8426606623b042fb2
